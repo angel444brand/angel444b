@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angel 444 Clothing Brand</title>
+<style>
+:root{--bg:#000000;--card:#000000;--text:#f5f5f5;--accent:#ff6a00}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Tahoma}
+body{background:var(--bg);color:var(--text)}
+header{background:#000;padding:15px;text-align:center}
+.logo{font-size:28px;font-weight:bold;letter-spacing:2px}
+.container{max-width:1200px;margin:auto;padding:20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border-radius:14px;box-shadow:0 10px 25px rgba(0, 0, 0, 0.4);overflow:hidden}
+.img-box{height:260px;background:#000000;display:flex;align-items:center;justify-content:center;color:#000000}
+.info{padding:15px}
+.tag{background:var(--accent);padding:5px 12px;border-radius:20px;font-size:13px;display:inline-block}
+.price{margin:10px 0;font-size:18px;font-weight:bold}
+.cart-btn{width:100%;background:var(--accent);border:none;padding:12px;color:#fff;border-radius:8px;cursor:pointer}
+section{margin-top:50px}
+.contact{text-align:center}
+.social a{margin:0 10px;color:#fff;text-decoration:none;font-weight:bold}
+footer{text-align:center;margin:40px 0;color:#888}
+</style>
+<script>
+// Sends order details directly to WhatsApp
+function sendWhatsAppOrder(e) {
+e.preventDefault();
+const product = document.getElementById('product').value;
+const size = document.getElementById('size').value;
+const color = document.getElementById('color').value;
+const qty = document.getElementById('qty').value;
+const location = document.getElementById('location').value;
+
+
+if (!size || !color || !qty || !location) {
+alert('Please complete all order details');
+return;
+}
+
+
+const message = `Hello Angel 444 👕%0AProduct: ${product}%0ASize: ${size}%0AColor: ${color}%0AQuantity: ${qty}%0ALocation: ${location}`;
+window.open(`https://wa.me/233536454237?text=${message}`, '_blank');
+alert('✅ Order sent via WhatsApp!,We will Get Back to You within 24hrs');
+}
+</script>
+</head>
+<body>
+<header>
+<div class="logo">ANGEL 444</div>
+<p>Clothing Brand</p>
+<img src="BackgroundEraser_20251206_221833382.png" alt=""width="100"header="50">
+</header>
+<div class="container">
+<h2>Shop From Angel444</h2>
+<div class="products">
+
+
+<div class="card">
+<image src="teeen.jpg" class="img-box" alt="angel 444 T-Shirt"></image>
+<div class="info">
+<span class="tag">Free Delivery • Worldwide</span>
+<h3>Angel 444 T‑Shirt</h3>
+<div class="price">GHC 130</div>
+
+
+<form onsubmit="sendWhatsAppOrder(event)">
+<input type="hidden" id="product" value="Angel 444 T-Shirt">
+
+
+<label>Select Size</label>
+<select id="size" required style="width:100%;padding:10px;margin:10px 0;border-radius:6px">
+<option value="">Choose size</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+</select>
+<label>Select Color</label>
+<select id="color" required style="width:100%;padding:10px;margin:10px 0;border-radius:6px">
+<option value="">Choose color</option>
+<option>Black</option>
+<option>White</option>
+</select>
+
+
+<label>Quantity</label>
+<input type="number" id="qty" min="1" value="1" required style="width:100%;padding:10px;margin-bottom:10px;border-radius:6px">
+
+
+<input type="text" id="location" placeholder="Your Location" required style="width:100%;padding:10px;margin-bottom:10px;border-radius:6px">
+
+
+<button type="submit" class="cart-btn">Order via WhatsApp</button>
+</form>
+</div>
+</div>
+
+
+</div>
+<section class="contact">
+<h2>Contact Us</h2>
+<p>📞 Mobile: <strong>0536454237</strong></p>
+<p>📦 Delivery: Worldwide</p>
+</section>
+
+
+<section class="social">
+<h2>Follow Us</h2>
+<a href="https://www.instagram.com/angel444brand?igsh=MWRsMWplYWRnbWhxcQ==">Instagram</a>
+<a href="https://www.tiktok.com/@angel444brand?_r=1&_t=ZS-92BSKvbxlOa">TikTok</a>
+</section>
+</div>
+
+
+<footer>© 2025 Angel 444 Clothing Brand</footer>
+</body>
+</html>
